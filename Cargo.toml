@@ -3,7 +3,7 @@ members = ["crates/collin-core", "crates/collin-cli"]
 resolver = "2"
 
 [workspace.package]
-version = "0.12.2"
+version = "0.12.3"
 edition = "2021"
 rust-version = "1.82"
 license = "FSL-1.1-MIT"
@@ -13,7 +13,7 @@ license = "FSL-1.1-MIT"
 # is a patch upstream can take as it is, with its own test (0028). The commit
 # carries a collin-engine-N tag there, so that no rewrite of a branch can take
 # it away.
-flowscope-core = { git = "https://github.com/IL-William/flowscope", rev = "b904397fb6f51e3894a2988c6cbc5161c14fc7e5" }
+flowscope-core = { git = "https://github.com/IL-William/flowscope", rev = "6cf36c0863a779645edabf6e024b12b5c23f863b" }
 # The engine's own parser version, named here only to walk its syntax tree.
 sqlparser = { version = "0.61", features = ["visitor"] }
 serde = { version = "1", features = ["derive"] }

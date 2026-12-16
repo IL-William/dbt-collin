@@ -179,3 +179,9 @@ fell to a name without its schema. `book_ratings`, `loan_titles` and
 `shelf_tags` give their lineage as written. Jaffle Shop and Shopify do not
 move, cache and totals, `--indirect` included; lineage-library's nineteen
 marks for the two go.
+
+Moved to `collin-engine-9`, the thirteenth with vite 6.4.6 in the fork's npm
+manifests (GHSA-p4f5-76q4-ffq7). Nothing Rust changed, so the lineage cannot
+move; the pin moves anyway because `cargo install --git` checks out the whole
+fork at the pinned rev, and the pin decides which manifests land in the cargo
+cache.

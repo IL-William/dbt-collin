@@ -36,9 +36,9 @@ Linux on x86_64 and one for Windows on x86_64, each with a build provenance
 GitHub attests:
 
 ```
-curl -LO https://github.com/IL-William/dbt-collin/releases/download/v0.12.2/collin-v0.12.2-aarch64-apple-darwin.tar.gz
-gh attestation verify collin-v0.12.2-aarch64-apple-darwin.tar.gz --repo IL-William/dbt-collin
-tar -xzf collin-v0.12.2-aarch64-apple-darwin.tar.gz
+curl -LO https://github.com/IL-William/dbt-collin/releases/download/v0.12.3/collin-v0.12.3-aarch64-apple-darwin.tar.gz
+gh attestation verify collin-v0.12.3-aarch64-apple-darwin.tar.gz --repo IL-William/dbt-collin
+tar -xzf collin-v0.12.3-aarch64-apple-darwin.tar.gz
 ```
 
 The binary is not notarized. Downloaded with `curl` it runs as is; downloaded
@@ -62,9 +62,9 @@ curl -sSL https://github.com/IL-William/dbt-collin/releases/latest/download/SHA2
 The archive, with the README and the LICENSE, is there too:
 
 ```
-curl -LO https://github.com/IL-William/dbt-collin/releases/download/v0.12.2/collin-v0.12.2-x86_64-pc-windows-msvc.zip
-gh attestation verify collin-v0.12.2-x86_64-pc-windows-msvc.zip --repo IL-William/dbt-collin
-unzip collin-v0.12.2-x86_64-pc-windows-msvc.zip
+curl -LO https://github.com/IL-William/dbt-collin/releases/download/v0.12.3/collin-v0.12.3-x86_64-pc-windows-msvc.zip
+gh attestation verify collin-v0.12.3-x86_64-pc-windows-msvc.zip --repo IL-William/dbt-collin
+unzip collin-v0.12.3-x86_64-pc-windows-msvc.zip
 ```
 
 `collin.exe` is not signed. Downloaded with `curl` in Git Bash it runs as is;
@@ -77,7 +77,7 @@ compiler, which `cargo install` does.
 From source, with Rust 1.82 or later:
 
 ```
-cargo install --locked --git https://github.com/IL-William/dbt-collin --tag v0.12.2 collin-cli
+cargo install --locked --git https://github.com/IL-William/dbt-collin --tag v0.12.3 collin-cli
 ```
 
 `collin --version` says which collin it is, and the cache it writes names it
